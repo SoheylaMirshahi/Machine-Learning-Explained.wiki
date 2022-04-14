@@ -2,7 +2,10 @@ Regression is the base for finding any relation in data. We all have been famili
  
 It can happen sometimes that the relation in data can not be shown in the form of a line but rather there is some curve (Called polynomial regression).
 In the following Figure, you see the difference between linear regression and Polynomial regressions.
+
 ![](Regression.png)
+
+
  Name of regressions by their degree: 
  Degree 0 – constant
  Degree 1 – linear , Linear_model = lm(y ~ x)
@@ -10,8 +13,9 @@ In the following Figure, you see the difference between linear regression and Po
  Degree 3 – cubic, Cubic_model = lm(y ~ x + x^2 + x^3)
 
 The higher the degree the more curvature we add to the model.
+
 ````
- import numpy as np
+import numpy as np
 import matplotlib.pyplot as plt
 
 def estimate_coef(x, y):
