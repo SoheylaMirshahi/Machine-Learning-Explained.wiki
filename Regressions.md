@@ -3,11 +3,11 @@ Regression is the base for finding any relation in data. We all have been famili
 It can happen sometimes that the relation in data can not be shown in the form of a line but rather there is some curve (Called polynomial regression).
 In the following Figure, you see the difference between linear regression and Polynomial regressions.
 ![](https://static.wixstatic.com/media/2d2ac8_52b733aca9e24d17839e87c2492dd634~mv2.png/v1/fill/w_740,h_381,al_c,lg_1,q_90/2d2ac8_52b733aca9e24d17839e87c2492dd634~mv2.webp)
-Name of regressions by their degree: 
-Degree 0 – constant
-Degree 1 – linear , Linear_model = lm(y ~ x)
-Degree 2 – quadratic, Quadratic_model = lm(y ~ x + x^2)
-Degree 3 – cubic, Cubic_model = lm(y ~ x + x^2 + x^3)
+ Name of regressions by their degree: 
+ Degree 0 – constant
+ Degree 1 – linear , Linear_model = lm(y ~ x)
+ Degree 2 – quadratic, Quadratic_model = lm(y ~ x + x^2)
+ Degree 3 – cubic, Cubic_model = lm(y ~ x + x^2 + x^3)
 
 The higher the degree the more curvature we add to the model.
 ````
