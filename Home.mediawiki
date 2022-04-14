@@ -1,0 +1,3 @@
+Welcome to the Machine-Learning-Explained wiki!
+
+The first important concept to explain is linear regression.
