@@ -1,4 +1,5 @@
 Welcome to the Machine-Learning-Explained wiki!
 
 The first important concept to explain is linear regression.
-https://courses.cognitiveclass.ai/courses/course-v1:BDU+ML0101EN+v4/courseware/76d637cbe8024e509dc445df847e6c3a/dde323440a21472fadd4ef87816f1d9a/?child=first
+
+
