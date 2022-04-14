@@ -1,9 +1,9 @@
 Regression is the base for finding any relation in data. We all have been familiar with it. The very basic form is linear regression in the form of a line. but the is also multiple linear regression where Y (dependant variable) can be written as a function for more than one independent variable (X1, X2, etc).
  
 It can happen sometimes that the relation in data can not be shown in the form of a line but rather there is some curve (Called polynomial regression).
-In the following Figure, you see the difference between linear regression and Polynomial regressions.
+In the following Figure, you see the difference between linear regression and Polynomial regression, [source](https://medium.datadriveninvestor.com/complete-guide-on-linear-regression-vs-polynomial-regression-with-implementation-in-python-964c64c28aa8) 
 
-![](Regression.png)
+[[https://github.com/SoheylaMirshahi/Machine-Learning-Explained/blob/main/Regression.png|alt=octocat]]
 
 
  Name of regressions by their degree: 
