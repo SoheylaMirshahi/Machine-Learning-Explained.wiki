@@ -1,0 +1,1 @@
+**The least-square** is the method to find the parameters of linear regression dependent variables.
