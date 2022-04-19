@@ -15,3 +15,5 @@ In the following Figure, you see the difference between linear regression and Po
 The higher the degree the more curvature we add to the model.
 
 
+## finding the parameters of linear regression: <be>
+Using the **least square method** one can find the parameters of independent variables.
