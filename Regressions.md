@@ -14,6 +14,10 @@ In the following Figure, you see the difference between linear regression and Po
 
 The higher the degree the more curvature we add to the model.
 
+## Non_linear regression: <be>
+when the degree of the independent variables is higher than one; it means that the regression is non-linear.
 
-## finding the parameters of linear regression: <be>
-Using the **least square method** one can find the parameters of independent variables.
+
+## Finding the parameters of a regression model: <be>
+Using the **least square method** one can find the parameters of independent variables. BUT ONLY if the regression is linear. For non-linear regression there is another story as it is harder.
+
